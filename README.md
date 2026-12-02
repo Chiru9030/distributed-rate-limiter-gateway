@@ -4,9 +4,19 @@
 [![Version](https://img.shields.io/badge/version-1.0.0-green.svg)](cmd/gateway/main.go)
 [![Go Version](https://img.shields.io/badge/go-1.24-blue.svg)](https://golang.org/)
 [![TypeScript SDK](https://img.shields.io/badge/@chiru9030/gateway--sdk-2.0.0-blue.svg)](sdk-ts/package.json)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Docker](https://img.shields.io/badge/Docker-Non--Root_UID_10001-2496ED?logo=docker&logoColor=white)](Dockerfile)
+[![Kubernetes](https://img.shields.io/badge/Kubernetes-Hardened-326CE5?logo=kubernetes&logoColor=white)](k8s/deployment.yaml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A high-performance, distributed **API Gateway** written in **Go 1.24** with weighted and round-robin multi-upstream load balancing, active `/health` node monitoring, atomic Redis Lua & in-memory rate limiting (**Token Bucket**, **Sliding Window Log**, and **Leaky Bucket**), SHA-256 constant-time API key auth, protected admin tenant hot-reloading, circuit breaking, Prometheus telemetry, an embedded **jQuery Control Plane UI** (`/dashboard`), and a typed **TypeScript Client SDK**.
+
+---
+
+## Live Demo & Screenshot
+
+![FluxGate Live Demo](docs/demo.gif)
+
+![FluxGate Control Plane](docs/screenshot.png)
 
 ---
 
